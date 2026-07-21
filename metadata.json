@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Dashboard Yarn Dyeing",
+  "description": "Dashboard interaktif Rencana Pencelupan Harian (RPH) PPIC dan Alokasi Mesin Dyeing Yarn",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
